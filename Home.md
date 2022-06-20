@@ -6,7 +6,7 @@
 
 
 ## Old item from Enderchest removed after installing this plugin
-* Ask your player to remove item from there Echest. or if you remove the plugin, you will get old enderchest.
+* It will move automatically. But make sure all player have **enderplus.lvl.3** perm to get that
 
 ## Deleted world file but enderchest data not removing.
 * remove data.yml of the plugin
