@@ -17,6 +17,9 @@
 ## How to add permission?
 * You can use [Luckperms](https://luckperms.net/) for that
 
+## Player can't use /enderchest command
+* Make sure player have **enderplus.ec.own** and at least **enderplus.lvl.1** perm
+
 
 
 ## Found a bug?
